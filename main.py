@@ -22,5 +22,6 @@ def main() -> None:
     print(ENTRY)
 
 
+# Entry point: write the ruling exactly as judged.
 if __name__ == "__main__":
     main()
